@@ -22,6 +22,8 @@ def main():
     width = int.from_bytes(data[16:20], "big")
     height = int.from_bytes(data[20:24], "big")
     assert (width, height) == (1024, 1024), (width, height)
+    # The gate also wants a whole file: the PNG must end with its IEND chunk.
+    assert data[-12:-4] == b"\x00\x00\x00\x00IEND", "cat.png is truncated"
     try:
         os.makedirs("/output", exist_ok=True)
         path = "/output/entry.png"
