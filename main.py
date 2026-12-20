@@ -190,8 +190,9 @@ for x in (548,643,738):
     line(x,232,x+(x-643)//6,300,20,GREY_DD)
 for (x1,y1,x2,y2) in [(420,430,486,452),(424,500,492,496),(866,430,800,452),(862,500,794,496)]:
     line(x1,y1,x2,y2,16,GREY_DD)
-# tilted halo
+# tilted halo with innocent sparkles
 ring(648,172,112,32,17,C("#c9852a")); ring(648,168,112,32,13,GOLD)
+star(512,150,17,GOLD); star(788,196,13,GOLD); star(560,108,11,WHITE)
 # muzzle
 ellipse(643,574,150,98,CREAM)
 # eyes huge, darting left toward screen
@@ -252,6 +253,7 @@ ellipse(158,910,110,17,C("#5a3420"))
 rrect(96,826,92,72,14,C("#2a9d8f")); ellipse(142,826,46,16,C("#5a3420"))
 ring(196,862,26,26,11,C("#2a9d8f"),-70,80)
 curve([(150,928),(230,948),(300,940)],13,C("#5a3420"))
+circle(318,936,9,C("#5a3420")); circle(96,934,7,C("#5a3420"))
 # paw prints in coffee
 for (x,y) in [(262,966),(330,982)]:
     ellipse(x,y,17,13,C("#5a3420"))
